@@ -1,0 +1,14 @@
+{
+  "name": "PediaMNT — Guía clínica de Medicina Natural y Tradicional Pediátrica",
+  "short_name": "PediaMNT",
+  "description": "Manual diseñado para la atención integral al paciente en edad pediátrica con modalidades de Medicina Natural y Tradicional.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0F1416",
+  "theme_color": "#0F1416",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
