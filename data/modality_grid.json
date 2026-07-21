@@ -1,0 +1,171 @@
+{
+  "ageLabels": [
+    "Recién Nacido",
+    "Lactante",
+    "Transicional",
+    "Escolar",
+    "Adolescente"
+  ],
+  "grid": [
+    {
+      "modality": "HELIOTALA SOTERAPIA",
+      "values": [
+        "X",
+        "X",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "modality": "MASAJE TUINA",
+      "values": [
+        "",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    },
+    {
+      "modality": "FITOTERA PIA",
+      "values": [
+        "Baños, cremas,lociones,jabones,pinceladas,",
+        "Baños, cremas,lociones,jabones,pinceladas,",
+        "Baños, cremas,lociones,jabones,pinceladas,jarabes",
+        "Baños, cremas,lociones,jabones,pinceladas,jarabes",
+        "Baños, cremas,lociones,jabones,pinceladas,jarabes,tinturas,infusiones"
+      ]
+    },
+    {
+      "modality": "APITERAPIA",
+      "values": [
+        "",
+        "",
+        "2,5cc",
+        "5cc",
+        "5cc"
+      ]
+    },
+    {
+      "modality": "DIGITOPUN TURA",
+      "values": [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    },
+    {
+      "modality": "ACUPUNTURA",
+      "values": [
+        "",
+        "",
+        "",
+        "Mayores de 7 años",
+        "X"
+      ]
+    },
+    {
+      "modality": "DIETOTERAPIA",
+      "values": [
+        "LME",
+        "LME,LMC en mayores de 6 meses",
+        "LMC hasta 2 años,Orientación nutricional naturista.",
+        "Orientación nutricional naturista.",
+        "Orientación nutricional naturista."
+      ]
+    },
+    {
+      "modality": "HOMEOPA TÍA",
+      "values": [
+        "",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    },
+    {
+      "modality": "TERAPIA FLORAL",
+      "values": [
+        "",
+        "",
+        "X",
+        "X",
+        "X"
+      ]
+    },
+    {
+      "modality": "EDUCACIÓN NUTRICIO NAL NATURISTA",
+      "values": [
+        "",
+        "",
+        "x",
+        "X",
+        "X"
+      ]
+    },
+    {
+      "modality": "LASER TERAPIA",
+      "values": [
+        "",
+        "",
+        "",
+        "X",
+        "X"
+      ]
+    },
+    {
+      "modality": "MOXI BUSTIÓN",
+      "values": [
+        "",
+        "",
+        "",
+        "X",
+        "X"
+      ]
+    },
+    {
+      "modality": "VENTOSA",
+      "values": [
+        "",
+        "",
+        "",
+        "",
+        "X"
+      ]
+    },
+    {
+      "modality": "HIDROTERAPIA",
+      "values": [
+        "",
+        "",
+        "X",
+        "X",
+        "X"
+      ]
+    },
+    {
+      "modality": "BAILOTERAPIA",
+      "values": [
+        "",
+        "",
+        "X",
+        "X",
+        "X"
+      ]
+    },
+    {
+      "modality": "Ozonoterapia",
+      "values": [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    }
+  ]
+}
