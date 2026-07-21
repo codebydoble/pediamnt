@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0F1416">
+  <meta name="description"
+    content="PWA diseñada para la atención integral al paciente en edad pediátrica con modalidades de Medicina Natural y Tradicional.">
+  <link rel="icon" type="image/png" href="icons/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+  <link rel="shortcut icon" href="icons/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="PediaMNT">
+  <link rel="manifest" href="icons/site.webmanifest">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="author" content="Yoandy Doble Herrera - codebydoble">
+  <title>PediaMNT — Guía clínica de Medicina Natural y Tradicional Pediátrica.</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+
+  <div id="app" class="app"></div>
+
+  <nav class="tabbar" id="tabbar">
+    <button class="tab-btn" data-route="home" aria-label="Inicio">
+      <svg viewBox="0 0 24 24" class="tab-icon">
+        <path d="M4 11.5 12 4l8 7.5V20a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z" />
+      </svg>
+      <span>Inicio</span>
+    </button>
+    <button class="tab-btn" data-route="drug" aria-label="Medicamentos">
+      <svg viewBox="0 0 24 24" class="tab-icon">
+        <path d="M6 3h12v4a4 4 0 0 1-4 4h-1v3h3v7H8v-7h3v-3H10a4 4 0 0 1-4-4z" />
+      </svg>
+      <span>Fármacos</span>
+    </button>
+    <button class="tab-btn" data-route="pathology" aria-label="Patologías">
+      <svg viewBox="0 0 24 24" class="tab-icon">
+        <path d="M12 3c1 3-2 4-2 7a2 2 0 0 0 4 0c0-1-.5-1.5-.5-2.5 2 1 3.5 3.5 3.5 6a5 5 0 0 1-10 0c0-4 3-6 5-10.5z" />
+      </svg>
+      <span>Síntomas</span>
+    </button>
+    <button class="tab-btn" data-route="age" aria-label="Por edad">
+      <svg viewBox="0 0 24 24" class="tab-icon">
+        <circle cx="12" cy="8" r="3.2" />
+        <path d="M5 20c0-4 3-6.5 7-6.5s7 2.5 7 6.5" />
+      </svg>
+      <span>Edad</span>
+    </button>
+    <button class="tab-btn" data-route="acupuncture" aria-label="Puntos y microsistemas">
+      <svg viewBox="0 0 24 24" class="tab-icon">
+        <circle cx="12" cy="4.5" r="1.4" />
+        <circle cx="7" cy="10" r="1.2" />
+        <circle cx="17" cy="10" r="1.2" />
+        <circle cx="12" cy="13" r="1.2" />
+        <path d="M12 6v14M7 11l5 2M17 11l-5 2" />
+      </svg>
+      <span>Puntos</span>
+    </button>
+  </nav>
+
+  <script src="js/data-store.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/screens/home.js"></script>
+  <script src="js/screens/drug-search.js"></script>
+  <script src="js/screens/pathology.js"></script>
+  <script src="js/screens/age.js"></script>
+  <script src="js/screens/acupuncture.js"></script>
+  <script src="js/screens/detail.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
