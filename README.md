@@ -5,8 +5,10 @@ Natural and Traditional Medicine (NTM) in pediatric patients, based on the manua
 
 > Manual designed for comprehensive care of pediatric patients
 > using Natural and Traditional Medicine modalities.
-> Author: Leidi Tamara Véliz Guerra.
-> Developer: Yoandy Doble Herrera
+
+Author: Leidi Tamara Véliz Guerra.
+
+Developer: Yoandy Doble Herrera.
 
 ![PWA PediaMNT quick reference regarding
 Natural and Traditional Medicine by codebydoble](/assets/images/PediaMNT-preview.png)
