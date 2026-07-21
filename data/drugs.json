@@ -1,0 +1,362 @@
+[
+  {
+    "no": "01",
+    "conventional": "Acetazolamida 250 mg x 10 tabletas",
+    "unit": "Tir",
+    "natural": "Caña santa E.F. x 30 ml. Té de riñón E.F. x 30 ml."
+  },
+  {
+    "no": "02",
+    "conventional": "Aspirina x 10",
+    "unit": "Tir",
+    "natural": "Naranjas. Tintura 20 % x 30 ml."
+  },
+  {
+    "no": "03",
+    "conventional": "Ácido fólico 5 mg x 20 tabletas",
+    "unit": "Tir",
+    "natural": "Polen capsulas y melito. Jarabe cañadonga por 120 ml."
+  },
+  {
+    "no": "04",
+    "conventional": "Loción anti solar x 115 ml.",
+    "unit": "Fco",
+    "natural": "Aloe crema al 10 %."
+  },
+  {
+    "no": "05",
+    "conventional": "Bencidamina crema x 25 g.",
+    "unit": "Tbo",
+    "natural": "Aloe crema al 50 %."
+  },
+  {
+    "no": "06",
+    "conventional": "Benzoato de bencilo Loción x 110 ml.",
+    "unit": "Fco",
+    "natural": "Loción pediculicida extil 81. Loción de bentonita con azufre."
+  },
+  {
+    "no": "07",
+    "conventional": "Benzocaína comp. Ungüento rectal x 25 g.",
+    "unit": "Tbo",
+    "natural": "Aloe al 35 % ungüento rectal. Aloe supositorio."
+  },
+  {
+    "no": "08",
+    "conventional": "Nicetamida x 30 ml.",
+    "unit": "Fco",
+    "natural": "Melito estimulante. Melito de polen."
+  },
+  {
+    "no": "09",
+    "conventional": "Loción capilar x 120 ml.",
+    "unit": "Fco",
+    "natural": "Maloe, Loción capilar 2."
+  },
+  {
+    "no": "10",
+    "conventional": "Contractubex x 25 g.",
+    "unit": "Tbo",
+    "natural": "Crema de cebolla."
+  },
+  {
+    "no": "11",
+    "conventional": "Clotrimazol 1 % crema x 25 g.",
+    "unit": "Tbo",
+    "natural": "Crema antimicótica 1 y 2."
+  },
+  {
+    "no": "12",
+    "conventional": "Cosedal gotas por 15 ml.",
+    "unit": "Fco",
+    "natural": "Gotas antitusígenas."
+  },
+  {
+    "no": "13",
+    "conventional": "Cosedal x 10 tabletas",
+    "unit": "Tir",
+    "natural": "Gotas antitusígenas."
+  },
+  {
+    "no": "14",
+    "conventional": "Diazepam 5 mg x 10 tabletas",
+    "unit": "Tir",
+    "natural": "Tilo extracto fluido. Pasiflora extracto fluido."
+  },
+  {
+    "no": "15",
+    "conventional": "Difenhidramina jarabe x 60 ml.",
+    "unit": "Fco",
+    "natural": "Llantén droga cruda. Llantén extracto fluido."
+  },
+  {
+    "no": "16",
+    "conventional": "Difenhidramina comp. Jarabe x 120 ml.",
+    "unit": "Fco",
+    "natural": "Eucalipto extracto fluido. Tilo extracto fluido. Caña santa extracto fluido."
+  },
+  {
+    "no": "17",
+    "conventional": "Difenoxilato x 4 tabletas",
+    "unit": "Fco",
+    "natural": "Guayaba tintura al 20 %. Albahaca blanca tintura al 20 %. Melito de mangle rojo."
+  },
+  {
+    "no": "18",
+    "conventional": "Dermocilén pinceladas x 30 ml.",
+    "unit": "Fco",
+    "natural": "Guacamaya francesa tintura 20 %. Pino macho extracto fluido. Propóleo tintura al 10 – 20 %."
+  },
+  {
+    "no": "19",
+    "conventional": "Efedrina jarabe adulto x 120 ml.",
+    "unit": "Fco",
+    "natural": "Ajo tintura 20 %. Imefasma jarabe."
+  },
+  {
+    "no": "20",
+    "conventional": "Epidermizante ungüento x 15 g.",
+    "unit": "Tbo",
+    "natural": "Anamú pomada. Aloe crema al 50 %."
+  },
+  {
+    "no": "21",
+    "conventional": "Fumarato ferroso 110 mg x 20 tabletas",
+    "unit": "Tir",
+    "natural": "Polen cápsula y melito. Cañandonga jarabe."
+  },
+  {
+    "no": "22",
+    "conventional": "Fumarato ferroso inf. Suspensión.",
+    "unit": "Fco",
+    "natural": "Polen melito. Cañandonga jarabe."
+  },
+  {
+    "no": "23",
+    "conventional": "Furosemida x 10tabletas.",
+    "unit": "Tir",
+    "natural": "Mastuerzo papelillo. Té de riñón extracto fluido."
+  },
+  {
+    "no": "24",
+    "conventional": "Gel de hidróxido de aluminio x 230ml.",
+    "unit": "Fco",
+    "natural": "Gel aloe al 50 %. Extracto acuoso de aloe. Mangle rojo melito."
+  },
+  {
+    "no": "25",
+    "conventional": "Gel  de  hidróxido  de  aluminio  x  10 tabletas",
+    "unit": "Tir",
+    "natural": "Mangle rojo melito."
+  },
+  {
+    "no": "26",
+    "conventional": "Hidrato de cloral x 60 ml.",
+    "unit": "Fco",
+    "natural": "Tilo jarabe. Pasiflora extracto fluido. Melitos sedantes (I, II, III y IV)"
+  },
+  {
+    "no": "27",
+    "conventional": "Hidroclorotiazida   adultos x 20 tabletas",
+    "unit": "Tir",
+    "natural": "Té de riñón extracto fluido. Caña santa extracto fluido."
+  },
+  {
+    "no": "28",
+    "conventional": "Idoxuridina crema 0,5 % x 5 g.",
+    "unit": "Tbo",
+    "natural": "Aloe crema al 25 y 50 %."
+  },
+  {
+    "no": "29",
+    "conventional": "Indometacina x 10 tabletas",
+    "unit": "Tir",
+    "natural": "Ají tintura al 10 %. Ajo tintura 20 %."
+  },
+  {
+    "no": "30",
+    "conventional": "Kaoenterín suspensión oral x 115 ml.",
+    "unit": "Fco",
+    "natural": "Guayaba tintura al 20 %. Manzanilla tintura al 20 %. Mangle rojo melito."
+  },
+  {
+    "no": "31",
+    "conventional": "Kaobiespasmol polvo x 75 g.",
+    "unit": "Fco.",
+    "natural": "Guayaba tintura al 20 %. Manzanilla tintura al 20 %. Albahaca blanca tintura al 20 %. Mangle rojo melito."
+  },
+  {
+    "no": "32",
+    "conventional": "Ketotifeno 1 mg x 30 tabletas",
+    "unit": "Fco",
+    "natural": "Aloe jarabe 50 %. Imefasma jarabe."
+  },
+  {
+    "no": "33",
+    "conventional": "Lindano loción x 240 ml.",
+    "unit": "Fco",
+    "natural": "Loción pediculicida extil – 81. Loción corteza de plátano. Loción de bentonita y azufre."
+  },
+  {
+    "no": "34",
+    "conventional": "Mandelamina 0,5 g x 30 tabletas",
+    "unit": "Fco",
+    "natural": "Té de riñón extracto fluido."
+  },
+  {
+    "no": "35",
+    "conventional": "Meprobamato 400 mg x 10 tabletas",
+    "unit": "Tir",
+    "natural": "Tilo extracto fluido. Pasiflora extracto fluido."
+  },
+  {
+    "no": "36",
+    "conventional": "Metil bromuro de homatropina. Jarabe x 120 ml.",
+    "unit": "Fco",
+    "natural": "Toronjil de menta jarabe. Menta Japonesa jarabe."
+  },
+  {
+    "no": "37",
+    "conventional": "Metil bromuro de homatropina 2,5 mg x 20 tabletas",
+    "unit": "Tir",
+    "natural": "Toronjil de menta tintura 20 %. Menta Japonesa tintura 20 %."
+  },
+  {
+    "no": "38",
+    "conventional": "Micocilén talco x 100 g.",
+    "unit": "Caj",
+    "natural": "Guayaba talco. Talco secante."
+  },
+  {
+    "no": "39",
+    "conventional": "Metoclopramida   x 10 tabletas",
+    "unit": "Tir",
+    "natural": "Jengibre tintura 50 %. Hierba buena tintura 20 %. Toronjil de menta tintura 20 %. Menta Japonesa tintura 20 %."
+  },
+  {
+    "no": "40",
+    "conventional": "Metronidazol oral x 30 tabletas",
+    "unit": "Caj",
+    "natural": "Tintura de Propóleo 10 – 20 %. Tintura de ajo al 20 %."
+  },
+  {
+    "no": "41",
+    "conventional": "Micocilén ungüento x 25 g.",
+    "unit": "Tbo",
+    "natural": "Crema de propóleo 10 %."
+  },
+  {
+    "no": "42",
+    "conventional": "Neoasma x 10 tabletas",
+    "unit": "Tir",
+    "natural": "Aloe jarabe 50 %. Imefasma jarabe."
+  },
+  {
+    "no": "43",
+    "conventional": "Neomicina 0,5 % x 25 g.",
+    "unit": "Tbo",
+    "natural": "Caña santa crema al 2 – 5 %. Confitillo crema."
+  },
+  {
+    "no": "44",
+    "conventional": "Cafeína.",
+    "unit": "Amp",
+    "natural": "Jengibre tintura 50 %."
+  },
+  {
+    "no": "45",
+    "conventional": "Nitrazepan 5 mg x 20 tabletas",
+    "unit": "Tir",
+    "natural": "Tilo extracto fluido. Pasiflora extracto fluido."
+  },
+  {
+    "no": "46",
+    "conventional": "Nitrofurantoina 0,1 g x 20 tabletas",
+    "unit": "Tir",
+    "natural": "Té de riñón extracto fluido. Caña santa extracto fluido."
+  },
+  {
+    "no": "47",
+    "conventional": "Neoasma elixir x 120 ml.",
+    "unit": "Fco",
+    "natural": "Aloe jarabe al 50 %. Imefasma jarabe."
+  },
+  {
+    "no": "48",
+    "conventional": "Otomicol x 8 ml.",
+    "unit": "Fco",
+    "natural": "Gotas ópticas I, II y III."
+  },
+  {
+    "no": "49",
+    "conventional": "Paomín gotas x 15 ml.",
+    "unit": "Fco",
+    "natural": "Toronjil de menta jarabe 20 %. Hierba buena tintura 20 %. Menta Japonesa tintura 20 %."
+  },
+  {
+    "no": "50",
+    "conventional": "Pancreatina 325 mg x 50 tabletas",
+    "unit": "Fco",
+    "natural": "Hierba buena tintura 20 %. Toronjil de menta tintura. Menta Japonesa tintura."
+  },
+  {
+    "no": "51",
+    "conventional": "Piperazina jarabe x 120 ml.",
+    "unit": "Fco",
+    "natural": "Calabaza emulsión y papelillos."
+  },
+  {
+    "no": "52",
+    "conventional": "Pomada reductora x 25 g.",
+    "unit": "Tbo",
+    "natural": "Mostaza tópica."
+  },
+  {
+    "no": "53",
+    "conventional": "Reserpina 0,25 g x 20 tabletas",
+    "unit": "Tir",
+    "natural": "Caña santa tintura 20 %."
+  },
+  {
+    "no": "54",
+    "conventional": "Solución antiséptica bucal x 60 ml.",
+    "unit": "Fco",
+    "natural": "Llantén colutorio. Propóleo tintura 10 – 20 %. Itamo Real. Tintura 20 %."
+  },
+  {
+    "no": "55",
+    "conventional": "Crema secante x 25 g.",
+    "unit": "Tbo",
+    "natural": "Aloe crema 25 – 50 %."
+  },
+  {
+    "no": "56",
+    "conventional": "Salbutamol jarabe x 120 ml.",
+    "unit": "Fco",
+    "natural": "Imefasma jarabe."
+  },
+  {
+    "no": "57",
+    "conventional": "Salbutamol 2 mg x 10 tabletas",
+    "unit": "Tir",
+    "natural": "Imefasma jarabe."
+  },
+  {
+    "no": "58",
+    "conventional": "Salicilato de Na 0,3 g x 40 tabletas",
+    "unit": "Fco",
+    "natural": "Quita dolor tópico. Ají tintura al 10 %. Mostaza tópica."
+  },
+  {
+    "no": "59",
+    "conventional": "Sales de rehidratación Oral x 7 g.",
+    "unit": "Sobres",
+    "natural": "Suero  casero  oral:  En  una  botella  de agua  hervida:  Jugo  de  un  limón,  dos cucharadas de azúcar y una cucharadita de sal."
+  },
+  {
+    "no": "60",
+    "conventional": "Sedatusín elixir x 120 ml.",
+    "unit": "Fco",
+    "natural": "Orégano Francés jarabe 20 %."
+  }
+]
