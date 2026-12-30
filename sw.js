@@ -3,6 +3,7 @@ const ASSETS = [
   "./index.html",
   "./css/app.css",
   "./js/app.js",
+  "./js/utils.js",
   "./js/router.js",
   "./js/data-store.js",
   "./js/screens/home.js",

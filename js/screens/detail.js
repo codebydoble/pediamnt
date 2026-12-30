@@ -1,4 +1,8 @@
-const ScreenDetail = (() => {
+import { DataStore } from "../data-store.js"
+import { Router } from "../router.js"
+import { escapeHtml } from "../utils.js"
+
+export const ScreenDetail = (() => {
   function render(root, params) {
     DataStore.load().then(() => {
       if (params.type === "drug") renderDrug(root, params)
@@ -28,7 +32,7 @@ const ScreenDetail = (() => {
     if (hits.length === 0) return ""
     return `
       <div class="banner-danger">
-        <svg viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><line x1="12" y1="9" x2="12" y2="14"/><circle cx="12" cy="17.5" r="0.6" fill="currentColor"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 3l10 18H2z" aria-hidden="true"/><line x1="12" y1="9" x2="12" y2="14"/><circle cx="12" cy="17.5" r="0.6" fill="currentColor"/></svg>
         <div>
           <p class="banner-title">Contraindicación para esta edad</p>
           <p class="banner-body">${hits.map(escapeHtml).join(" ")}</p>
@@ -196,10 +200,6 @@ const ScreenDetail = (() => {
     `
     root.appendChild(screen)
     wire(root, params.fromTab)
-  }
-
-  function escapeHtml(s) {
-    return (s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c])
   }
 
   return { render }
