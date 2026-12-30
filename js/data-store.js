@@ -1,5 +1,5 @@
 // Data store: loads extracted manual data and provides query/matching logic.
-const DataStore = (() => {
+export const DataStore = (() => {
   let drugs = []
   let modalityGrid = { ageLabels: [], grid: [] }
   let contraindications = []
@@ -90,7 +90,7 @@ const DataStore = (() => {
   }
 
   function getDrug(no) {
-    return drugs.find((x) => x.no === no)
+    return drugs.find((x) => String(x.no) === String(no))
   }
 
   // returns applicable hard-blocking rules given an ageKey (approx months) + free-text modality/context
