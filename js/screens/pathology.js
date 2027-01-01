@@ -1,6 +1,6 @@
 import { DataStore } from "../data-store.js"
 import { Router } from "../router.js"
-import { escapeHtml, debounce, sanitizeQuery } from "../utils.js"
+import { escapeHtml, debounce, sanitizeQuery, emptyStateHtml, loadingStateHtml, TAG_LABELS } from "../utils.js"
 
 export const ScreenPathology = (() => {
   async function render(root) {
@@ -53,17 +53,16 @@ export const ScreenPathology = (() => {
     const input = screen.querySelector("#path-search")
     const results = screen.querySelector("#path-results")
     const sysList = screen.querySelector("#sys-list")
-    const TAG_LABEL = { phyto: "Fitoterapia", acu: "Acupuntura", homeo: "Homeopatía", api: "Apiterapia" }
 
     function drawSystems() {
       sysList.innerHTML = DataStore.allPathologySystems()
         .map(
           (s) => `
-        <div class="card" data-key="${s.key}">
+        <button type="button" class="card" data-key="${s.key}">
           <div class="card-title">${escapeHtml(s.label)}</div>
           <p class="card-sub">Ver tratamientos según patología para este sistema.</p>
-          <div class="card-foot"><span class="tag tag-${s.tag}">${TAG_LABEL[s.tag]}</span></div>
-        </div>
+          <div class="card-foot"><span class="tag tag-${s.tag}">${escapeHtml(TAG_LABELS[s.tag] || s.tag)}</span></div>
+        </button>
       `,
         )
         .join("")
@@ -81,17 +80,17 @@ export const ScreenPathology = (() => {
       sysList.style.display = "none"
       const hits = DataStore.searchPathologies(query)
       if (hits.length === 0) {
-        results.innerHTML = `<div class="empty-state">Error cargando datos. Intenta nuevamente.</div>`
+        results.innerHTML = emptyStateHtml("Sin resultados. Prueba otro término.")
         return
       }
       results.innerHTML = hits
         .slice(0, 25)
         .map(
           (h) => `
-          <div class="card" data-key="${h.systemKey}">
+          <button type="button" class="card" data-key="${h.systemKey}">
             <div class="card-title">${escapeHtml(h.systemLabel)}</div>
             <p class="card-sub">${escapeHtml(h.line)}</p>
-          </div>
+          </button>
         `,
         )
         .join("")
@@ -108,7 +107,7 @@ export const ScreenPathology = (() => {
       await DataStore.load()
       drawSystems()
     } catch {
-      results.innerHTML = `<div class="empty-state">Error cargando datos. Intenta nuevamente.</div>`
+      results.innerHTML = emptyStateHtml("Sin resultados. Prueba otro término.")
     }
 
     pathForm.addEventListener("submit", (e) => {

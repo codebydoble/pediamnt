@@ -6,8 +6,8 @@
 /**
  * Normalize search text: trim, lowercase, strip HTML tags, collapse spaces.
  * Keeps Spanish accents and ñ (unlike overly aggressive regexes).
- * @param {String} raw The raw input string from the search bar.
- * @returns {String} Sanitized query string for searching drugs.
+ * @param {unknown} raw
+ * @returns {string}
  */
 export function sanitizeQuery(raw) {
   return String(raw || "")
@@ -52,4 +52,30 @@ export function debounce(fn, ms = 200) {
       fn(...args)
     }, ms)
   }
+}
+
+/**
+ * Loading placeholder markup (skeleton-ish).
+ * @param {string} [message="Cargando…"]
+ * @returns {string}
+ */
+export function loadingStateHtml(message = "Cargando…") {
+  return `<div class="empty-state empty-state--loading" role="status" aria-live="polite">${escapeHtml(message)}</div>`
+}
+
+/**
+ * Empty / error message markup.
+ * @param {string} message
+ * @returns {string}
+ */
+export function emptyStateHtml(message) {
+  return `<div class="empty-state" role="status">${escapeHtml(message)}</div>`
+}
+
+/** Human labels for pathology system tags */
+export const TAG_LABELS = {
+  phyto: "Fitoterapia",
+  acu: "Acupuntura",
+  homeo: "Homeopatía",
+  api: "Apiterapia",
 }

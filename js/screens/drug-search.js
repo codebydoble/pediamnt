@@ -1,6 +1,6 @@
 import { DataStore } from "../data-store.js"
 import { Router } from "../router.js"
-import { sanitizeQuery, escapeHtml, debounce } from "../utils.js"
+import { sanitizeQuery, escapeHtml, debounce, emptyStateHtml, loadingStateHtml } from "../utils.js"
 
 export const ScreenDrugSearch = (() => {
   async function render(root, params) {
@@ -24,7 +24,7 @@ export const ScreenDrugSearch = (() => {
         type="search"
         id="drug-input"
         name="drug-query"
-        placeholder="Ej: Diazepam, Aspirina..."
+        placeholder="Buscar Diazepam, Aspirina..."
         autocomplete="off"
         enterkeyhint="search"
         maxlength="80"
@@ -56,7 +56,7 @@ export const ScreenDrugSearch = (() => {
     function draw(query) {
       const list = DataStore.searchDrugs(query)
       if (list.length === 0) {
-        results.innerHTML = `<div class="empty-state">Sin resultados. Prueba otro término.</div>`
+        results.innerHTML = emptyStateHtml("Sin resultados. Prueba otro término.")
         return
       }
       results.innerHTML = list
@@ -71,7 +71,9 @@ export const ScreenDrugSearch = (() => {
         )
         .join("")
       results.querySelectorAll("[data-no]").forEach((c) => {
-        c.addEventListener("click", () => Router.go("detail", { type: "drug", no: c.dataset.no, fromTab: "drug" }))
+        c.addEventListener("click", () =>
+          Router.go("detail", { type: "drug", no: c.dataset.no, fromTab: "drug" }),
+        )
       })
     }
 
@@ -80,13 +82,14 @@ export const ScreenDrugSearch = (() => {
       draw(sanitizeQuery(raw))
     }, 200)
 
+    results.innerHTML = loadingStateHtml("Cargando fármacos…")
     try {
       await DataStore.load()
       const initial = sanitizeQuery(params?.query)
       if (initial) input.value = initial
       draw(initial)
     } catch {
-      results.innerHTML = `<div class="empty-state">Error cargando datos. Intenta nuevamente.</div>`
+      results.innerHTML = emptyStateHtml("Error cargando datos. Intenta nuevamente.")
     }
 
     searchForm.addEventListener("submit", (e) => {
