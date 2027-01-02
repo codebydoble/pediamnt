@@ -52,21 +52,27 @@ export const DataStore = (() => {
   let references = []
   let credits = []
 
+  async function fetchJson(url) {
+    const r = await fetch(url)
+    if (!r.ok) throw new Error(`Failed to load ${url}: ${r.status}`)
+    return r.json()
+  }
+
   async function load() {
     if (loaded) return
     const [d, g, c, p, path, prev, fruto, ozono, ear, hand, refs, creators] = await Promise.all([
-      fetch("data/drugs.json").then((r) => r.json()),
-      fetch("data/modality_grid.json").then((r) => r.json()),
-      fetch("data/contraindications.json").then((r) => r.json()),
-      fetch("data/acupoints.json").then((r) => r.json()),
-      fetch("data/pathologies.json").then((r) => r.json()),
-      fetch("data/prevention.json").then((r) => r.json()),
-      fetch("data/frutoterapia.json").then((r) => r.json()),
-      fetch("data/ozonoterapia.json").then((r) => r.json()),
-      fetch("data/ear_microsystem.json").then((r) => r.json()),
-      fetch("data/hand_microsystem.json").then((r) => r.json()),
-      fetch("data/references.json").then((r) => r.json()),
-      fetch("data/credits.json").then((r) => r.json()),
+      fetchJson("data/drugs.json"),
+      fetchJson("data/modality_grid.json"),
+      fetchJson("data/contraindications.json"),
+      fetchJson("data/acupoints.json"),
+      fetchJson("data/pathologies.json"),
+      fetchJson("data/prevention.json"),
+      fetchJson("data/frutoterapia.json"),
+      fetchJson("data/ozonoterapia.json"),
+      fetchJson("data/ear_microsystem.json"),
+      fetchJson("data/hand_microsystem.json"),
+      fetchJson("data/references.json"),
+      fetchJson("data/credits.json"),
     ])
     drugs = d
     modalityGrid = g
@@ -190,8 +196,32 @@ export const DataStore = (() => {
     return credits
   }
 
+
+  function isLoaded() {
+    return loaded
+  }
+
+  /**
+   * Cross-domain search for home / global search UI.
+   * @param {string} query already normalized preferred
+   * @returns {{ drugs: object[], pathologies: object[] }}
+   */
+  function searchGlobal(query) {
+    const q = (query || "").trim().toLowerCase()
+    if (!q) return { drugs: [], pathologies: [] }
+    const drugHits = drugs.filter(
+      (x) =>
+        (x.conventional || "").toLowerCase().includes(q) ||
+        (x.natural || "").toLowerCase().includes(q),
+    )
+    const pathHits = searchPathologies(q)
+    return { drugs: drugHits.slice(0, 15), pathologies: pathHits.slice(0, 15) }
+  }
+
   return {
     load,
+    isLoaded,
+    searchGlobal,
     searchDrugs,
     getDrug,
     getContraindicationsFor,
